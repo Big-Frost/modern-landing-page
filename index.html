@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Modern landing page template by Frost." />
+    <title>Nova — Modern Landing Page</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <!-- Ambient background -->
+    <div class="bg" aria-hidden="true"></div>
+
+    <!-- Top scroll progress -->
+    <div class="progress" aria-hidden="true"><span class="progress__bar"></span></div>
+
+    <!-- Header -->
+    <header class="header" id="top">
+      <div class="container header__inner">
+        <a class="brand" href="#top" aria-label="Nova home">
+          <span class="brand__dot"></span>
+          <span class="brand__name">Nova</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary navigation">
+          <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="navMenu">
+            <span class="sr-only">Open menu</span>
+            <span class="nav__icon" aria-hidden="true"></span>
+          </button>
+
+          <div class="nav__menu" id="navMenu">
+            <a class="nav__link" href="#features">Features</a>
+            <a class="nav__link" href="#how">How it works</a>
+            <a class="nav__link" href="#pricing">Pricing</a>
+            <a class="nav__link" href="#faq">FAQ</a>
+            <a class="btn btn--small" href="#cta">Get Started</a>
+
+            <button class="theme" id="themeToggle" type="button" aria-label="Toggle theme">
+              <span class="theme__icon" aria-hidden="true">☾</span>
+              <span class="theme__text">Theme</span>
+            </button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero section">
+        <div class="container hero__grid">
+          <div class="hero__copy reveal">
+            <div class="pill">
+              <span class="pill__dot"></span>
+              Launch-ready UI • Fast • Clean
+            </div>
+
+            <h1 class="hero__title">
+              Build a <span class="accent">premium</span> landing page that converts — without the noise.
+            </h1>
+
+            <p class="hero__sub">
+              Nova is a modern landing template with smooth animations, clear hierarchy, and a conversion-focused layout.
+              Perfect for startups, portfolios, and product launches.
+            </p>
+
+            <div class="hero__cta">
+              <a class="btn" href="#pricing">See Pricing</a>
+              <a class="btn btn--ghost" href="#features">Explore Features</a>
+            </div>
+
+            <div class="trust">
+              <p class="trust__label">Trusted by teams who ship fast</p>
+              <div class="trust__row" aria-hidden="true">
+                <span class="chip">Design</span>
+                <span class="chip">Startups</span>
+                <span class="chip">Creators</span>
+                <span class="chip">Agencies</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__visual reveal">
+            <div class="mock">
+              <div class="mock__top">
+                <span class="dot dot--r"></span>
+                <span class="dot dot--y"></span>
+                <span class="dot dot--g"></span>
+              </div>
+
+              <div class="mock__body">
+                <div class="kpi">
+                  <p class="kpi__label">Conversion</p>
+                  <p class="kpi__value"><span data-counter="38">0</span>%</p>
+                </div>
+
+                <div class="spark">
+                  <div class="spark__bar" style="height: 40%"></div>
+                  <div class="spark__bar" style="height: 70%"></div>
+                  <div class="spark__bar" style="height: 55%"></div>
+                  <div class="spark__bar" style="height: 90%"></div>
+                  <div class="spark__bar" style="height: 62%"></div>
+                  <div class="spark__bar" style="height: 100%"></div>
+                </div>
+
+                <div class="note">
+                  <p class="note__title">What you get</p>
+                  <ul class="note__list">
+                    <li>Sticky navigation + mobile menu</li>
+                    <li>Reveal animations + progress bar</li>
+                    <li>Pricing + FAQ + CTA section</li>
+                  </ul>
+                </div>
+
+                <div class="mock__tag">Modern UI • Vanilla JS</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="container">
+          <div class="marquee" aria-hidden="true">
+            <div class="marquee__track">
+              <span>Frontend • UI • UX • Conversion • Smooth • Modern • Premium •</span>
+              <span>Frontend • UI • UX • Conversion • Smooth • Modern • Premium •</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURES -->
+      <section class="section" id="features">
+        <div class="container">
+          <header class="section__head reveal">
+            <h2 class="section__title">Features that make it feel premium</h2>
+            <p class="section__lead">
+              Clear layout, strong typography, smooth interactions — built to help users trust your product.
+            </p>
+          </header>
+
+          <div class="grid3">
+            <article class="card reveal">
+              <h3>Modern hierarchy</h3>
+              <p>Spacing and typography that reads like a real product, not a school project.</p>
+              <div class="meta">Manrope • Responsive • Clean</div>
+            </article>
+
+            <article class="card reveal">
+              <h3>Smooth transitions</h3>
+              <p>Reveal animations using IntersectionObserver and reduced-motion support.</p>
+              <div class="meta">Accessible • Fast • Lightweight</div>
+            </article>
+
+            <article class="card reveal">
+              <h3>Conversion layout</h3>
+              <p>Hero → Features → How → Pricing → FAQ → CTA. The order is intentional.</p>
+              <div class="meta">Simple • Effective • Professional</div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOW -->
+      <section class="section" id="how">
+        <div class="container split">
+          <div class="reveal">
+            <h2 class="section__title">How it works</h2>
+            <p class="section__lead">A clean, repeatable structure you can adapt for any product.</p>
+
+            <ol class="steps">
+              <li class="step">
+                <span class="step__num">01</span>
+                <div>
+                  <p class="step__title">Pick a message</p>
+                  <p class="step__text">One clear value proposition — no confusion.</p>
+                </div>
+              </li>
+
+              <li class="step">
+                <span class="step__num">02</span>
+                <div>
+                  <p class="step__title">Show proof</p>
+                  <p class="step__text">Features and simple metrics build trust fast.</p>
+                </div>
+              </li>
+
+              <li class="step">
+                <span class="step__num">03</span>
+                <div>
+                  <p class="step__title">Close with clarity</p>
+                  <p class="step__text">Pricing, FAQ, and CTA make action easy.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <aside class="panel reveal">
+            <h3 class="panel__title">Quick stats</h3>
+            <div class="stats">
+              <div class="stat">
+                <p class="stat__num"><span data-counter="95">0</span>%</p>
+                <p class="stat__label">Mobile ready</p>
+              </div>
+              <div class="stat">
+                <p class="stat__num"><span data-counter="2">0</span>s</p>
+                <p class="stat__label">Fast load</p>
+              </div>
+              <div class="stat">
+                <p class="stat__num"><span data-counter="100">0</span>%</p>
+                <p class="stat__label">Vanilla JS</p>
+              </div>
+            </div>
+
+            <a class="btn btn--small" href="#cta">Use this template</a>
+            <p class="fine">Built by Frost (Frontend + Design)</p>
+          </aside>
+        </div>
+      </section>
+
+      <!-- PRICING -->
+      <section class="section" id="pricing">
+        <div class="container">
+          <header class="section__head reveal">
+            <h2 class="section__title">Pricing</h2>
+            <p class="section__lead">Simple pricing to help you demonstrate a real landing layout.</p>
+          </header>
+
+          <div class="pricing">
+            <article class="price reveal">
+              <h3>Starter</h3>
+              <p class="price__amt">$29</p>
+              <p class="price__desc">Great for quick demos and personal use.</p>
+              <ul class="price__list">
+                <li>Hero + features</li>
+                <li>Basic sections</li>
+                <li>Responsive</li>
+              </ul>
+              <a class="btn btn--ghost btn--small" href="#cta">Choose Starter</a>
+            </article>
+
+            <article class="price price--pro reveal">
+              <div class="badge">Most Popular</div>
+              <h3>Pro</h3>
+              <p class="price__amt">$79</p>
+              <p class="price__desc">Perfect for creators and product launches.</p>
+              <ul class="price__list">
+                <li>Animations + progress bar</li>
+                <li>Pricing + FAQ</li>
+                <li>Sticky nav + mobile menu</li>
+              </ul>
+              <a class="btn btn--small" href="#cta">Choose Pro</a>
+            </article>
+
+            <article class="price reveal">
+              <h3>Team</h3>
+              <p class="price__amt">$169</p>
+              <p class="price__desc">For agencies shipping multiple pages.</p>
+              <ul class="price__list">
+                <li>Reusable components</li>
+                <li>Design system feel</li>
+                <li>Support & updates</li>
+              </ul>
+              <a class="btn btn--ghost btn--small" href="#cta">Choose Team</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section" id="faq">
+        <div class="container">
+          <header class="section__head reveal">
+            <h2 class="section__title">FAQ</h2>
+            <p class="section__lead">Answers that remove friction.</p>
+          </header>
+
+          <div class="faq">
+            <button class="qa reveal" type="button" aria-expanded="false">
+              <span class="qa__q">Is this a real project for my portfolio?</span>
+              <span class="qa__icon" aria-hidden="true">+</span>
+              <span class="qa__a">Yes. Deploy it and link it as a “Modern Landing Page” project.</span>
+            </button>
+
+            <button class="qa reveal" type="button" aria-expanded="false">
+              <span class="qa__q">Can I edit colors and text?</span>
+              <span class="qa__icon" aria-hidden="true">+</span>
+              <span class="qa__a">Absolutely. Update CSS variables and section content — everything is structured.</span>
+            </button>
+
+            <button class="qa reveal" type="button" aria-expanded="false">
+              <span class="qa__q">Does it support reduced motion?</span>
+              <span class="qa__icon" aria-hidden="true">+</span>
+              <span class="qa__a">Yes. Animations are disabled if the user prefers reduced motion.</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="section" id="cta">
+        <div class="container cta reveal">
+          <div>
+            <h2 class="cta__title">Ready to ship a premium landing page?</h2>
+            <p class="cta__text">
+              Use this as a portfolio project. Replace content with your own product, and deploy.
+            </p>
+          </div>
+
+          <form class="cta__form" id="ctaForm">
+            <label class="sr-only" for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="Enter email" required />
+            <button class="btn" type="submit">Get the template</button>
+            <p class="fine" id="ctaNote" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p>© <span id="year"></span> Nova. Built by Frost.</p>
+        <a class="link" href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
